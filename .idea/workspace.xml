@@ -4,16 +4,9 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="30c75c04-38d3-44e6-825e-c49003b025f9" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/repo-rocketmq/src/main/resources/log4j2-spring.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/jpa-buddy.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/uiDesigner.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/repo-rocketmq/src/main/java/org/repo/rocketmq/controller/RocketMQController.java" beforeDir="false" afterPath="$PROJECT_DIR$/repo-rocketmq/src/main/java/org/repo/rocketmq/controller/RocketMQController.java" afterDir="false" />
+    <list default="true" id="30c75c04-38d3-44e6-825e-c49003b025f9" name="Changes" comment="hello">
+      <change afterPath="$PROJECT_DIR$/send_msg.sh" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -42,36 +35,36 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Deploy to Host.Deploy to Host.executor": "Run",
-    "Maven.parent-rocketmq [clean,install].executor": "Run",
-    "Maven.parent-rocketmq [clean].executor": "Run",
-    "Maven.parent-rocketmq [install].executor": "Run",
-    "Maven.parent-rocketmq [verify].executor": "Run",
-    "Maven.repo-rocketmq [clean:clean,package].executor": "Run",
-    "Maven.repo-rocketmq [clean].executor": "Run",
-    "Maven.repo-rocketmq [mvn,clean:clean,package].executor": "Run",
-    "Maven.repo-rocketmq [package].executor": "Run",
-    "RunOnceActivity.OpenProjectViewOnStart": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "git-widget-placeholder": "main",
-    "ignore.virus.scanning.warn.message": "true",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "D:/Users/yangs/IdeaProjects/parent-rocketmq/repo-rocketmq",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "project.structure.last.edited": "Artifacts",
-    "project.structure.proportion": "0.15",
-    "project.structure.side.proportion": "0.24367817",
-    "settings.build.tools.auto.reload": "ALL",
-    "settings.editor.selected.configurable": "preferences.lookFeel",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Deploy to Host.Deploy to Host.executor&quot;: &quot;Run&quot;,
+    &quot;Maven.parent-rocketmq [clean,install].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.parent-rocketmq [clean].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.parent-rocketmq [install].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.parent-rocketmq [verify].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.repo-rocketmq [clean:clean,package].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.repo-rocketmq [clean].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.repo-rocketmq [mvn,clean:clean,package].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.repo-rocketmq [package].executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/Users/yangs/IdeaProjects/parent-rocketmq/repo-rocketmq&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Artifacts&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.24367817&quot;,
+    &quot;settings.build.tools.auto.reload&quot;: &quot;ALL&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.lookFeel&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="D:\Users\yangs\IdeaProjects\parent-rocketmq\repo-rocketmq\src" />
@@ -138,8 +131,26 @@
       <updated>1790390586274</updated>
       <workItem from="1790390588736" duration="2992000" />
       <workItem from="1790396323713" duration="2744000" />
-      <workItem from="1790399173523" duration="4324000" />
+      <workItem from="1790399173523" duration="10067000" />
+      <workItem from="1793448735577" duration="2429000" />
     </task>
+    <task id="LOCAL-00001" summary="hello">
+      <option name="closed" value="true" />
+      <created>1790404473137</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1790404473137</updated>
+    </task>
+    <task id="LOCAL-00002" summary="hello">
+      <option name="closed" value="true" />
+      <created>1790404644062</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1790404644062</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -155,5 +166,9 @@
         </entry>
       </map>
     </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="hello" />
+    <option name="LAST_COMMIT_MESSAGE" value="hello" />
   </component>
 </project>
