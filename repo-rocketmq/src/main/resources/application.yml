@@ -8,7 +8,7 @@ spring:
     maxMessageSize: 4194304
     compressMsgBodyOverHowmuch: 4096
     retryAnotherBrokerWhenNotStoreOk: true
-
+    ConsumerGroup: yangkaihu
 
 springdoc:
   api-docs:
@@ -33,3 +33,9 @@ management:
   metrics:
     tags:
       application: duudle
+logging:
+  level:
+    root: INFO
+    sun.util.logging: WARN
+    org.apache.juli: WARN
+    org.springframework.boot.actuate: INFO

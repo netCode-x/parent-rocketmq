@@ -1,0 +1,183 @@
+2026-12-26 10:01:34,561 INFO org.springframework.boot.StartupInfoLogger [main] Starting RepoRocketmqApplication using Java 21.0.12 with PID 18608 (D:\Users\yangs\IdeaProjects\parent-rocketmq\repo-rocketmq\target\classes started by yangs in D:\Users\yangs\IdeaProjects\parent-rocketmq)
+2026-12-26 10:01:34,579 INFO org.springframework.boot.SpringApplication [main] No active profile set, falling back to 1 default profile: "default"
+2026-12-26 10:01:38,324 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat initialized with port 4567 (http)
+2026-12-26 10:01:38,368 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-4567"]
+2026-12-26 10:01:38,380 INFO org.apache.juli.logging.DirectJDKLog [main] Starting service [Tomcat]
+2026-12-26 10:01:38,382 INFO org.apache.juli.logging.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/10.1.41]
+2026-12-26 10:01:38,638 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
+2026-12-26 10:01:38,639 INFO org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 3947 ms
+2026-12-26 10:01:41,812 INFO org.repo.rocketmq.producer.ProduceConfig [main] RocketMQ Producer 启动成功, topic=T_yangkaihu_test, nameServer=192.168.100.110:9876;192.168.100.110:9877
+2026-12-26 10:01:41,850 INFO org.repo.rocketmq.consumer.consumerConfig [main] RocketMQ Consumer 启动成功
+2026-12-26 10:01:42,122 INFO org.springframework.validation.beanvalidation.OptionalValidatorFactoryBean [main] Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+2026-12-26 10:01:43,652 INFO org.springframework.boot.actuate.endpoint.web.EndpointLinksResolver [main] Exposing 2 endpoints beneath base path '/actuator'
+2026-12-26 10:01:43,823 INFO org.apache.juli.logging.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-4567"]
+2026-12-26 10:01:43,847 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat started on port 4567 (http) with context path '/'
+2026-12-26 10:01:43,877 INFO org.springframework.boot.StartupInfoLogger [main] Started RepoRocketmqApplication in 11.168 seconds (process running for 14.774)
+2026-12-26 10:01:45,053 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:01:45,563 INFO org.apache.juli.logging.DirectJDKLog [RMI TCP Connection(1)-198.18.0.1] Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-26 10:01:45,563 INFO org.springframework.web.servlet.FrameworkServlet [RMI TCP Connection(1)-198.18.0.1] Initializing Servlet 'dispatcherServlet'
+2026-12-26 10:01:45,567 INFO org.springframework.web.servlet.FrameworkServlet [RMI TCP Connection(1)-198.18.0.1] Completed initialization in 3 ms
+2026-12-26 10:01:48,110 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:02:15,229 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:02:18,240 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:02:44,846 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:02:47,864 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:03:14,838 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:03:17,872 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:03:44,827 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:03:47,836 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:04:14,821 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:04:17,824 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:04:44,853 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:04:47,918 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:05:14,910 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:05:18,029 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:05:44,848 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:05:47,842 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:06:14,840 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:06:17,843 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:06:44,837 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:06:47,852 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:07:14,843 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:07:17,850 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:07:45,042 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:07:48,061 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:08:14,840 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:08:17,861 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:08:44,843 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:08:47,856 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:09:14,830 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:09:17,835 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:09:44,835 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:09:47,832 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:10:14,870 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:10:17,861 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:10:44,846 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:10:47,841 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:11:14,820 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:11:17,824 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:11:44,830 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:11:47,841 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:12:14,820 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:12:17,826 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:12:44,831 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:12:47,830 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:13:14,843 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:13:17,858 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:13:44,821 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:13:47,825 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:14:14,827 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:14:17,837 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:14:44,842 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:14:47,859 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:15:14,836 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:15:17,850 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:15:44,828 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:15:47,838 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:16:14,819 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:16:17,819 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:16:44,844 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:16:47,859 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:17:14,838 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:17:17,848 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:17:44,837 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:17:47,846 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:18:14,825 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:18:17,833 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:18:44,829 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:18:47,842 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:19:14,840 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:19:17,834 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:19:44,823 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:19:47,824 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:20:14,853 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:20:17,839 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:20:44,832 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:20:47,849 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:21:14,830 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:21:17,840 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:21:44,823 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:21:47,835 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:22:14,831 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:22:17,833 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:22:44,839 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:22:47,842 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:23:14,827 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:23:17,838 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:23:44,831 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:23:47,835 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:24:14,833 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:24:17,849 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:24:44,830 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:24:47,832 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:25:14,833 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:25:17,837 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:25:44,821 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:25:47,827 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:26:14,832 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:26:17,837 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:26:44,839 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:26:47,843 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:27:14,827 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:27:17,832 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:27:44,822 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:27:47,837 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:28:14,828 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:28:17,844 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:28:44,845 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:28:47,853 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:28:53,897 INFO org.springframework.boot.web.embedded.tomcat.GracefulShutdown [SpringApplicationShutdownHook] Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-26 10:28:54,013 INFO org.springframework.boot.web.embedded.tomcat.GracefulShutdown [tomcat-shutdown] Graceful shutdown complete
+2026-12-26 10:29:07,344 INFO org.springframework.boot.StartupInfoLogger [main] Starting RepoRocketmqApplication using Java 21.0.12 with PID 32028 (D:\Users\yangs\IdeaProjects\parent-rocketmq\repo-rocketmq\target\classes started by yangs in D:\Users\yangs\IdeaProjects\parent-rocketmq)
+2026-12-26 10:29:07,362 INFO org.springframework.boot.SpringApplication [main] No active profile set, falling back to 1 default profile: "default"
+2026-12-26 10:29:09,920 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat initialized with port 4567 (http)
+2026-12-26 10:29:09,957 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-4567"]
+2026-12-26 10:29:09,961 INFO org.apache.juli.logging.DirectJDKLog [main] Starting service [Tomcat]
+2026-12-26 10:29:09,962 INFO org.apache.juli.logging.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/10.1.41]
+2026-12-26 10:29:10,099 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
+2026-12-26 10:29:10,100 INFO org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 2650 ms
+2026-12-26 10:29:10,882 INFO org.repo.rocketmq.producer.ProduceConfig [main] RocketMQ Producer 启动成功, topic=T_yangkaihu_test, nameServer=192.168.100.110:9876;192.168.100.110:9877
+2026-12-26 10:29:10,914 INFO org.repo.rocketmq.consumer.consumerConfig [main] RocketMQ Consumer 启动成功
+2026-12-26 10:29:11,137 INFO org.springframework.validation.beanvalidation.OptionalValidatorFactoryBean [main] Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+2026-12-26 10:29:11,774 INFO org.springframework.boot.actuate.endpoint.web.EndpointLinksResolver [main] Exposing 2 endpoints beneath base path '/actuator'
+2026-12-26 10:29:11,848 INFO org.apache.juli.logging.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-4567"]
+2026-12-26 10:29:11,866 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat started on port 4567 (http) with context path '/'
+2026-12-26 10:29:11,889 INFO org.springframework.boot.StartupInfoLogger [main] Started RepoRocketmqApplication in 5.881 seconds (process running for 7.805)
+2026-12-26 10:29:12,302 INFO org.apache.juli.logging.DirectJDKLog [RMI TCP Connection(2)-198.18.0.1] Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-26 10:29:12,303 INFO org.springframework.web.servlet.FrameworkServlet [RMI TCP Connection(2)-198.18.0.1] Initializing Servlet 'dispatcherServlet'
+2026-12-26 10:29:12,305 INFO org.springframework.web.servlet.FrameworkServlet [RMI TCP Connection(2)-198.18.0.1] Completed initialization in 2 ms
+2026-12-26 10:29:14,044 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:29:17,014 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:29:43,892 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:29:46,897 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:29:47,749 INFO org.springdoc.api.AbstractOpenApiResource [http-nio-4567-exec-2] Init duration for springdoc-openapi is: 617 ms
+2026-12-26 10:30:13,916 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:30:16,962 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:30:43,924 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:30:46,911 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:31:13,896 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:31:16,904 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:31:43,886 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:31:46,887 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:32:13,898 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:32:16,904 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:32:43,911 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:32:46,915 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:33:13,903 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:33:16,909 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:33:43,893 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:33:46,913 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:34:13,903 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:34:16,908 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:34:43,932 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:34:46,949 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:35:13,918 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:35:16,911 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:35:43,900 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:35:46,906 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:36:13,899 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:36:16,916 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true
+2026-12-26 10:36:42,625 INFO org.springframework.boot.web.embedded.tomcat.GracefulShutdown [SpringApplicationShutdownHook] Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-26 10:36:42,717 INFO org.springframework.boot.web.embedded.tomcat.GracefulShutdown [tomcat-shutdown] Graceful shutdown complete
+2026-12-26 10:36:43,240 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9877] result: true
+2026-12-26 10:36:43,459 INFO org.apache.rocketmq.logging.Slf4jLoggerFactory$Slf4jLogger [NettyClientSelector_1] closeChannel: close the connection to remote address[192.168.100.110:9876] result: true

@@ -46,5 +46,7 @@ public class RocketMQProperties {
      */
     @Value("${spring.rocketmq.retryAnotherBrokerWhenNotStoreOk:true}")
     private boolean retryAnotherBrokerWhenNotStoreOk;
+    @Value("${spring.rocketmq.ConsumerGroup: yangkaihu}")
+    private String ConsumerGroup;
 
 }
