@@ -87,37 +87,4 @@ public class RocketMQController {
                     .build();
         }
     }
-
-    @Operation(
-            summary = "启动/触发消费端",
-            description = "用于触发或检查 RocketMQ 消费端。Header 均可选。"
-    )
-    @ApiResponses({
-            @ApiResponse(responseCode = "200", description = "消费端已启动或已处于运行状态"),
-            @ApiResponse(responseCode = "500", description = "启动失败")
-    })
-    @PostMapping(value = "/consumer")
-    public SendMessageResponse consumer(
-            @Parameter(description = "主题，不传则使用默认 Topic")
-            @RequestHeader(value = HEADER_TOPIC, required = false) String topic,
-
-            @Parameter(description = "标签，可选")
-            @RequestHeader(value = HEADER_TAG, required = false) String tag,
-
-            @Parameter(description = "业务键，可选")
-            @RequestHeader(value = HEADER_KEY, required = false) String key) {
-        try {
-            consumerService.conusmerService();
-            return SendMessageResponse.builder()
-                    .success(true)
-                    .sendStatus("CONSUMER_STARTED")
-                    .build();
-        } catch (Exception e) {
-            log.error("启动消费者失败, topic={}, tag={}, key={}", topic, tag, key, e);
-            return SendMessageResponse.builder()
-                    .success(false)
-                    .errorMsg(e.getMessage())
-                    .build();
-        }
-    }
 }

@@ -1,14 +1,32 @@
-
 spring:
+  datasource:
+    url: jdbc:mysql://${DB_HOST}:${DB_PORT}/${DB_NAME}?sslMode=VERIFY_IDENTITY
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    hikari:
+      maximum-pool-size: 10
+      minimum-idle: 2
+      connection-timeout: 30000
+  jpa:
+    hibernate:
+      ddl-auto: update          # 首次启动自动建表；生产建议改 none + 手动建表
+    show-sql: false
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: true
+        dialect: org.hibernate.dialect.MySQLDialect
+
   rocketmq:
-    topic: T_yangkaihu_test
-    nameserver: 192.168.100.110:9876;192.168.100.110:9877
+    topic: ${TOPIC}
+    nameserver: ${NAMESERVER}
     sendMessageTimeout: 3000
     retryTimesWhenSendAsyncFailed: 3
     maxMessageSize: 4194304
     compressMsgBodyOverHowmuch: 4096
     retryAnotherBrokerWhenNotStoreOk: true
-    ConsumerGroup: yangkaihu
+    ConsumerGroup: ${SUBGROUP}
 
 springdoc:
   api-docs:
@@ -21,9 +39,9 @@ springdoc:
     operations-sorter: alpha
     display-request-duration: true
   default-produces-media-type: application/json
+
 server:
   port: 4567
-
 
 management:
   endpoints:
@@ -33,6 +51,7 @@ management:
   metrics:
     tags:
       application: duudle
+
 logging:
   level:
     root: INFO
