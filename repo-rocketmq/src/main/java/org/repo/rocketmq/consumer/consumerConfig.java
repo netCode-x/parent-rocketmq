@@ -23,6 +23,7 @@ public class consumerConfig {
         consumer.subscribe(properties.getTopic(),"*");
         consumer.setConsumerGroup(properties.getConsumerGroup());
         consumer.setConsumeFromWhere(ConsumeFromWhere.CONSUME_FROM_FIRST_OFFSET);
+        consumer.setConsumeTimeout(15L);
         log.info("初始化完成");
         return consumer;
     }

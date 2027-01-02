@@ -1,0 +1,21 @@
+核心思想：Redis 做第一道快速幂等/并发拦截，数据库唯一索引做最终兜底。
+一、整体流程
+Consumer 收到消息
+        │
+        ▼
+提取稳定唯一 ID（优先 UNIQ_KEY，其次 msgId）
+        │
+        ▼
+Redis Lua 原子判断/抢占
+  ├─ SUCCESS    → 直接返回 CONSUME_SUCCESS（重复消息，忽略）
+  ├─ PROCESSING → 返回 RECONSUME_LATER（正在消费/上次超时未结束，稍后重试）
+  └─ LOCKED     → 当前线程获得处理权，继续
+        │
+        ▼
+查数据库是否存在（兜底幂等）
+        │
+        ▼
+执行业务 + 写库 saveAndFlush
+        │
+  ├─ 成功 / 唯一索引冲突 → Redis 标记 SUCCESS → CONSUME_SUCCESS
+  └─ 其他异常          → Redis 标记 FAILED  → RECONSUME_LATER
